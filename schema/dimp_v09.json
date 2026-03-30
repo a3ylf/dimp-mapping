@@ -1,0 +1,2415 @@
+{
+  "0000": {
+    "nome_tabela": "dimp_0000",
+    "registro_principal": "0000",
+    "is_master": true,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "cod_ver",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "cod_fin",
+            "tipo_dado": "varchar(1)"
+          },
+          {
+            "nome_campo": "uf_fisco",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "cnpj",
+            "tipo_dado": "varchar(14)"
+          },
+          {
+            "nome_campo": "nome",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "dt_ini",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "dt_fin",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "tp_amb",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "mes_val",
+            "tipo_dado": "varchar(6)"
+          }
+        ]
+      },
+      {
+        "caminho": "0990",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "qtd_lin_",
+            "tipo_dado": "integer"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_ver",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_ver"
+        }
+      },
+      {
+        "nome_coluna": "cod_fin",
+        "tipo_dado": "varchar(1)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_fin"
+        }
+      },
+      {
+        "nome_coluna": "uf_fisco",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "uf_fisco"
+        }
+      },
+      {
+        "nome_coluna": "cnpj",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cnpj"
+        }
+      },
+      {
+        "nome_coluna": "nome",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nome"
+        }
+      },
+      {
+        "nome_coluna": "dt_ini",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_ini"
+        }
+      },
+      {
+        "nome_coluna": "dt_fin",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_fin"
+        }
+      },
+      {
+        "nome_coluna": "tp_amb",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "tp_amb"
+        }
+      },
+      {
+        "nome_coluna": "mes_val",
+        "tipo_dado": "varchar(6)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "mes_val"
+        }
+      },
+      {
+        "nome_coluna": "qtd_lin_",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0990",
+          "nome_campo": "qtd_lin_"
+        }
+      },
+      {
+        "nome_coluna": "sq_0000",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      }
+    ],
+    "chave_primaria": [
+      "sq_0000"
+    ],
+    "filhos": [
+      "dimp_0001"
+    ]
+  },
+  "0001": {
+    "nome_tabela": "dimp_0001",
+    "registro_principal": "0001",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "ind_mov",
+            "tipo_dado": "integer"
+          }
+        ]
+      },
+      {
+        "caminho": "0005",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "fant",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "end",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cep",
+            "tipo_dado": "varchar(8)"
+          },
+          {
+            "nome_campo": "cod_mun",
+            "tipo_dado": "varchar(7)"
+          },
+          {
+            "nome_campo": "uf",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "nome_resp",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "fone",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "email",
+            "tipo_dado": "varchar"
+          }
+        ]
+      },
+      {
+        "caminho": "0100",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "cod_cliente",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cnpj",
+            "tipo_dado": "varchar(14)"
+          },
+          {
+            "nome_campo": "cpf",
+            "tipo_dado": "varchar(11)"
+          },
+          {
+            "nome_campo": "n_fant",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "end",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cep",
+            "tipo_dado": "varchar(8)"
+          },
+          {
+            "nome_campo": "cod_mun",
+            "tipo_dado": "varchar(7)"
+          },
+          {
+            "nome_campo": "uf",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "nome_resp",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "fone_cont",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "email_cont",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "dt_creden",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "ind_sub",
+            "tipo_dado": "integer"
+          }
+        ]
+      },
+      {
+        "caminho": "0700",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "id_proc",
+            "tipo_dado": "varchar"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "ind_mov",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_mov"
+        }
+      },
+      {
+        "nome_coluna": "fant",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0005",
+          "nome_campo": "fant"
+        }
+      },
+      {
+        "nome_coluna": "end",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0005",
+          "nome_campo": "end"
+        }
+      },
+      {
+        "nome_coluna": "cep",
+        "tipo_dado": "varchar(8)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0005",
+          "nome_campo": "cep"
+        }
+      },
+      {
+        "nome_coluna": "cod_mun",
+        "tipo_dado": "varchar(7)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0005",
+          "nome_campo": "cod_mun"
+        }
+      },
+      {
+        "nome_coluna": "uf",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0005",
+          "nome_campo": "uf"
+        }
+      },
+      {
+        "nome_coluna": "nome_resp",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0005",
+          "nome_campo": "nome_resp"
+        }
+      },
+      {
+        "nome_coluna": "fone",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0005",
+          "nome_campo": "fone"
+        }
+      },
+      {
+        "nome_coluna": "email",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0005",
+          "nome_campo": "email"
+        }
+      },
+      {
+        "nome_coluna": "cod_cliente",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "cod_cliente"
+        }
+      },
+      {
+        "nome_coluna": "cnpj",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "cnpj"
+        }
+      },
+      {
+        "nome_coluna": "cpf",
+        "tipo_dado": "varchar(11)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "cpf"
+        }
+      },
+      {
+        "nome_coluna": "n_fant",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "n_fant"
+        }
+      },
+      {
+        "nome_coluna": "end_0100",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "end"
+        }
+      },
+      {
+        "nome_coluna": "cep_0100",
+        "tipo_dado": "varchar(8)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "cep"
+        }
+      },
+      {
+        "nome_coluna": "cod_mun_0100",
+        "tipo_dado": "varchar(7)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "cod_mun"
+        }
+      },
+      {
+        "nome_coluna": "uf_0100",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "uf"
+        }
+      },
+      {
+        "nome_coluna": "nome_resp_0100",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "nome_resp"
+        }
+      },
+      {
+        "nome_coluna": "fone_cont",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "fone_cont"
+        }
+      },
+      {
+        "nome_coluna": "email_cont",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "email_cont"
+        }
+      },
+      {
+        "nome_coluna": "dt_creden",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "dt_creden"
+        }
+      },
+      {
+        "nome_coluna": "ind_sub",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0100",
+          "nome_campo": "ind_sub"
+        }
+      },
+      {
+        "nome_coluna": "id_proc",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "0700",
+          "nome_campo": "id_proc"
+        }
+      },
+      {
+        "nome_coluna": "sq_0001",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_0000",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_0000"
+      }
+    ],
+    "chave_primaria": [
+      "sq_0001"
+    ],
+    "filhos": [
+      "dimp_0006",
+      "dimp_0105",
+      "dimp_0200",
+      "dimp_0300",
+      "dimp_0600"
+    ]
+  },
+  "0006": {
+    "nome_tabela": "dimp_0006",
+    "registro_principal": "0006",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "nome_tec",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "fone",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "email",
+            "tipo_dado": "varchar"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "nome_tec",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nome_tec"
+        }
+      },
+      {
+        "nome_coluna": "fone",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "fone"
+        }
+      },
+      {
+        "nome_coluna": "email",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "email"
+        }
+      },
+      {
+        "nome_coluna": "sq_0006",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_0001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_0001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_0006"
+    ],
+    "filhos": []
+  },
+  "0105": {
+    "nome_tabela": "dimp_0105",
+    "registro_principal": "0105",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cnpj",
+            "tipo_dado": "varchar(14)"
+          },
+          {
+            "nome_campo": "nome",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "qtd",
+            "tipo_dado": "integer"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cnpj",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cnpj"
+        }
+      },
+      {
+        "nome_coluna": "nome",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nome"
+        }
+      },
+      {
+        "nome_coluna": "qtd",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "qtd"
+        }
+      },
+      {
+        "nome_coluna": "sq_0105",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_0001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_0001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_0105"
+    ],
+    "filhos": []
+  },
+  "0200": {
+    "nome_tabela": "dimp_0200",
+    "registro_principal": "0200",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cod_mcapt",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "num_log",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "tipo_tecn",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "term_prop",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "marca",
+            "tipo_dado": "varchar"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_mcapt",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_mcapt"
+        }
+      },
+      {
+        "nome_coluna": "num_log",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "num_log"
+        }
+      },
+      {
+        "nome_coluna": "tipo_tecn",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "tipo_tecn"
+        }
+      },
+      {
+        "nome_coluna": "term_prop",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "term_prop"
+        }
+      },
+      {
+        "nome_coluna": "marca",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "marca"
+        }
+      },
+      {
+        "nome_coluna": "sq_0200",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_0001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_0001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_0200"
+    ],
+    "filhos": [
+      "dimp_0201"
+    ]
+  },
+  "0201": {
+    "nome_tabela": "dimp_0201",
+    "registro_principal": "0201",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cod_cliente",
+            "tipo_dado": "varchar"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_cliente",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_cliente"
+        }
+      },
+      {
+        "nome_coluna": "sq_0201",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_0200",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_0200"
+      }
+    ],
+    "chave_primaria": [
+      "sq_0201"
+    ],
+    "filhos": []
+  },
+  "0300": {
+    "nome_tabela": "dimp_0300",
+    "registro_principal": "0300",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cod_ip_par",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cnpj",
+            "tipo_dado": "varchar(14)"
+          },
+          {
+            "nome_campo": "nome",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "end",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cep",
+            "tipo_dado": "varchar(8)"
+          },
+          {
+            "nome_campo": "cod_mun",
+            "tipo_dado": "varchar(7)"
+          },
+          {
+            "nome_campo": "uf",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "nome_resp",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "fone_cont",
+            "tipo_dado": "varchar(11)"
+          },
+          {
+            "nome_campo": "email_cont",
+            "tipo_dado": "varchar"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_ip_par",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_ip_par"
+        }
+      },
+      {
+        "nome_coluna": "cnpj",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cnpj"
+        }
+      },
+      {
+        "nome_coluna": "nome",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nome"
+        }
+      },
+      {
+        "nome_coluna": "end",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "end"
+        }
+      },
+      {
+        "nome_coluna": "cep",
+        "tipo_dado": "varchar(8)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cep"
+        }
+      },
+      {
+        "nome_coluna": "cod_mun",
+        "tipo_dado": "varchar(7)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_mun"
+        }
+      },
+      {
+        "nome_coluna": "uf",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "uf"
+        }
+      },
+      {
+        "nome_coluna": "nome_resp",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nome_resp"
+        }
+      },
+      {
+        "nome_coluna": "fone_cont",
+        "tipo_dado": "varchar(11)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "fone_cont"
+        }
+      },
+      {
+        "nome_coluna": "email_cont",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "email_cont"
+        }
+      },
+      {
+        "nome_coluna": "sq_0300",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_0001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_0001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_0300"
+    ],
+    "filhos": []
+  },
+  "0600": {
+    "nome_tabela": "dimp_0600",
+    "registro_principal": "0600",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "tp_autoriz",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "cnpj",
+            "tipo_dado": "varchar(14)"
+          },
+          {
+            "nome_campo": "tp_transac",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "n_fant",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "end",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cep",
+            "tipo_dado": "varchar(8)"
+          },
+          {
+            "nome_campo": "cod_mun",
+            "tipo_dado": "varchar(7)"
+          },
+          {
+            "nome_campo": "uf",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "nome_resp",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "fone_cont",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "email_cont",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "dt_ini_aut",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "dt_fim_aut",
+            "tipo_dado": "date"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "tp_autoriz",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "tp_autoriz"
+        }
+      },
+      {
+        "nome_coluna": "cnpj",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cnpj"
+        }
+      },
+      {
+        "nome_coluna": "tp_transac",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "tp_transac"
+        }
+      },
+      {
+        "nome_coluna": "n_fant",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "n_fant"
+        }
+      },
+      {
+        "nome_coluna": "end",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "end"
+        }
+      },
+      {
+        "nome_coluna": "cep",
+        "tipo_dado": "varchar(8)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cep"
+        }
+      },
+      {
+        "nome_coluna": "cod_mun",
+        "tipo_dado": "varchar(7)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_mun"
+        }
+      },
+      {
+        "nome_coluna": "uf",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "uf"
+        }
+      },
+      {
+        "nome_coluna": "nome_resp",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nome_resp"
+        }
+      },
+      {
+        "nome_coluna": "fone_cont",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "fone_cont"
+        }
+      },
+      {
+        "nome_coluna": "email_cont",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "email_cont"
+        }
+      },
+      {
+        "nome_coluna": "dt_ini_aut",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_ini_aut"
+        }
+      },
+      {
+        "nome_coluna": "dt_fim_aut",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_fim_aut"
+        }
+      },
+      {
+        "nome_coluna": "sq_0600",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_0001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_0001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_0600"
+    ],
+    "filhos": []
+  },
+  "1001": {
+    "nome_tabela": "dimp_1001",
+    "registro_principal": "1001",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "ind_mov",
+            "tipo_dado": "integer"
+          }
+        ]
+      },
+      {
+        "caminho": "1990",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "qtd_lin_1",
+            "tipo_dado": "integer"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "ind_mov",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_mov"
+        }
+      },
+      {
+        "nome_coluna": "qtd_lin_1",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1990",
+          "nome_campo": "qtd_lin_1"
+        }
+      },
+      {
+        "nome_coluna": "sq_1001",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      }
+    ],
+    "chave_primaria": [
+      "sq_1001"
+    ],
+    "filhos": [
+      "dimp_1100",
+      "dimp_1200",
+      "dimp_1500",
+      "dimp_1600"
+    ]
+  },
+  "1100": {
+    "nome_tabela": "dimp_1100",
+    "registro_principal": "1100",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cod_ip_par",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cod_cliente",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "ind_comex",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "ind_extemp",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "dt_ini",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "dt_fin",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "valor",
+            "tipo_dado": "numeric(18,2)"
+          },
+          {
+            "nome_campo": "qtd",
+            "tipo_dado": "integer"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_ip_par",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_ip_par"
+        }
+      },
+      {
+        "nome_coluna": "cod_cliente",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_cliente"
+        }
+      },
+      {
+        "nome_coluna": "ind_comex",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_comex"
+        }
+      },
+      {
+        "nome_coluna": "ind_extemp",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_extemp"
+        }
+      },
+      {
+        "nome_coluna": "dt_ini",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_ini"
+        }
+      },
+      {
+        "nome_coluna": "dt_fin",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_fin"
+        }
+      },
+      {
+        "nome_coluna": "valor",
+        "tipo_dado": "numeric(18,2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "valor"
+        }
+      },
+      {
+        "nome_coluna": "qtd",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "qtd"
+        }
+      },
+      {
+        "nome_coluna": "sq_1100",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_1001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_1001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_1100"
+    ],
+    "filhos": [
+      "dimp_1110"
+    ]
+  },
+  "1110": {
+    "nome_tabela": "dimp_1110",
+    "registro_principal": "1110",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cod_mcapt",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "dt_op",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "valor",
+            "tipo_dado": "numeric(18,2)"
+          },
+          {
+            "nome_campo": "qtd",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "cnpj_adqui",
+            "tipo_dado": "varchar(14)"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_mcapt",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_mcapt"
+        }
+      },
+      {
+        "nome_coluna": "dt_op",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_op"
+        }
+      },
+      {
+        "nome_coluna": "valor",
+        "tipo_dado": "numeric(18,2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "valor"
+        }
+      },
+      {
+        "nome_coluna": "qtd",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "qtd"
+        }
+      },
+      {
+        "nome_coluna": "cnpj_adqui",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cnpj_adqui"
+        }
+      },
+      {
+        "nome_coluna": "sq_1110",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_1100",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_1100"
+      }
+    ],
+    "chave_primaria": [
+      "sq_1110"
+    ],
+    "filhos": [
+      "dimp_1115"
+    ]
+  },
+  "1115": {
+    "nome_tabela": "dimp_1115",
+    "registro_principal": "1115",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "nsu",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cod_aut",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "id_transac",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "ind_split",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "cod_bandeira",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "hora_operacao",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "valor",
+            "tipo_dado": "numeric(18,2)"
+          },
+          {
+            "nome_campo": "nat_oper",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "geo",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "ind_nat_jur",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "ind_tp_pix",
+            "tipo_dado": "integer"
+          }
+        ]
+      },
+      {
+        "caminho": "1120",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "uf_dest",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "chave_nf",
+            "tipo_dado": "varchar(44)"
+          },
+          {
+            "nome_campo": "cnpj_dest",
+            "tipo_dado": "varchar(14)"
+          },
+          {
+            "nome_campo": "cpf_dest",
+            "tipo_dado": "varchar(11)"
+          },
+          {
+            "nome_campo": "id_dest",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "chave_nfse",
+            "tipo_dado": "varchar(44)"
+          },
+          {
+            "nome_campo": "chave_dce",
+            "tipo_dado": "varchar(44)"
+          },
+          {
+            "nome_campo": "uf_origem",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "cnpj_origem",
+            "tipo_dado": "varchar(14)"
+          },
+          {
+            "nome_campo": "id_pedido",
+            "tipo_dado": "varchar"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "nsu",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nsu"
+        }
+      },
+      {
+        "nome_coluna": "cod_aut",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_aut"
+        }
+      },
+      {
+        "nome_coluna": "id_transac",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "id_transac"
+        }
+      },
+      {
+        "nome_coluna": "ind_split",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_split"
+        }
+      },
+      {
+        "nome_coluna": "cod_bandeira",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_bandeira"
+        }
+      },
+      {
+        "nome_coluna": "hora_operacao",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "hora_operacao"
+        }
+      },
+      {
+        "nome_coluna": "valor",
+        "tipo_dado": "numeric(18,2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "valor"
+        }
+      },
+      {
+        "nome_coluna": "nat_oper",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nat_oper"
+        }
+      },
+      {
+        "nome_coluna": "geo",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "geo"
+        }
+      },
+      {
+        "nome_coluna": "ind_nat_jur",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_nat_jur"
+        }
+      },
+      {
+        "nome_coluna": "ind_tp_pix",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_tp_pix"
+        }
+      },
+      {
+        "nome_coluna": "uf_dest",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "uf_dest"
+        }
+      },
+      {
+        "nome_coluna": "chave_nf",
+        "tipo_dado": "varchar(44)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "chave_nf"
+        }
+      },
+      {
+        "nome_coluna": "cnpj_dest",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "cnpj_dest"
+        }
+      },
+      {
+        "nome_coluna": "cpf_dest",
+        "tipo_dado": "varchar(11)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "cpf_dest"
+        }
+      },
+      {
+        "nome_coluna": "id_dest",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "id_dest"
+        }
+      },
+      {
+        "nome_coluna": "chave_nfse",
+        "tipo_dado": "varchar(44)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "chave_nfse"
+        }
+      },
+      {
+        "nome_coluna": "chave_dce",
+        "tipo_dado": "varchar(44)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "chave_dce"
+        }
+      },
+      {
+        "nome_coluna": "uf_origem",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "uf_origem"
+        }
+      },
+      {
+        "nome_coluna": "cnpj_origem",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "cnpj_origem"
+        }
+      },
+      {
+        "nome_coluna": "id_pedido",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1120",
+          "nome_campo": "id_pedido"
+        }
+      },
+      {
+        "nome_coluna": "sq_1115",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_1110",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_1110"
+      }
+    ],
+    "chave_primaria": [
+      "sq_1115"
+    ],
+    "filhos": []
+  },
+  "1200": {
+    "nome_tabela": "dimp_1200",
+    "registro_principal": "1200",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cod_ip_par",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cod_cliente",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cod_mcapt",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "nsu",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cod_aut",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "id_transac",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "dt_op",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "dt_canc",
+            "tipo_dado": "date"
+          },
+          {
+            "nome_campo": "tipo_canc",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "vl_orig",
+            "tipo_dado": "numeric(18,2)"
+          },
+          {
+            "nome_campo": "vl_canc",
+            "tipo_dado": "numeric(18,2)"
+          }
+        ]
+      },
+      {
+        "caminho": "1220",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "uf_dest",
+            "tipo_dado": "varchar(2)"
+          },
+          {
+            "nome_campo": "chave_nf",
+            "tipo_dado": "varchar(44)"
+          },
+          {
+            "nome_campo": "cnpj_dest",
+            "tipo_dado": "varchar(14)"
+          },
+          {
+            "nome_campo": "cpf_dest",
+            "tipo_dado": "varchar(11)"
+          },
+          {
+            "nome_campo": "id_dest",
+            "tipo_dado": "varchar(20)"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_ip_par",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_ip_par"
+        }
+      },
+      {
+        "nome_coluna": "cod_cliente",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_cliente"
+        }
+      },
+      {
+        "nome_coluna": "cod_mcapt",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_mcapt"
+        }
+      },
+      {
+        "nome_coluna": "nsu",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nsu"
+        }
+      },
+      {
+        "nome_coluna": "cod_aut",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_aut"
+        }
+      },
+      {
+        "nome_coluna": "id_transac",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "id_transac"
+        }
+      },
+      {
+        "nome_coluna": "dt_op",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_op"
+        }
+      },
+      {
+        "nome_coluna": "dt_canc",
+        "tipo_dado": "date",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "dt_canc"
+        }
+      },
+      {
+        "nome_coluna": "tipo_canc",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "tipo_canc"
+        }
+      },
+      {
+        "nome_coluna": "vl_orig",
+        "tipo_dado": "numeric(18,2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "vl_orig"
+        }
+      },
+      {
+        "nome_coluna": "vl_canc",
+        "tipo_dado": "numeric(18,2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "vl_canc"
+        }
+      },
+      {
+        "nome_coluna": "uf_dest",
+        "tipo_dado": "varchar(2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1220",
+          "nome_campo": "uf_dest"
+        }
+      },
+      {
+        "nome_coluna": "chave_nf",
+        "tipo_dado": "varchar(44)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1220",
+          "nome_campo": "chave_nf"
+        }
+      },
+      {
+        "nome_coluna": "cnpj_dest",
+        "tipo_dado": "varchar(14)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1220",
+          "nome_campo": "cnpj_dest"
+        }
+      },
+      {
+        "nome_coluna": "cpf_dest",
+        "tipo_dado": "varchar(11)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1220",
+          "nome_campo": "cpf_dest"
+        }
+      },
+      {
+        "nome_coluna": "id_dest",
+        "tipo_dado": "varchar(20)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "1220",
+          "nome_campo": "id_dest"
+        }
+      },
+      {
+        "nome_coluna": "sq_1200",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_1001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_1001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_1200"
+    ],
+    "filhos": []
+  },
+  "1500": {
+    "nome_tabela": "dimp_1500",
+    "registro_principal": "1500",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cod_ip_par",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cod_cliente",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "ind_comex",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "ind_extemp",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "periodo",
+            "tipo_dado": "varchar(6)"
+          },
+          {
+            "nome_campo": "valor",
+            "tipo_dado": "numeric(18,2)"
+          },
+          {
+            "nome_campo": "qtd",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "cod_mcapt",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "nat_oper",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "ind_nat_jur",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "ind_tp_pix",
+            "tipo_dado": "integer"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_ip_par",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_ip_par"
+        }
+      },
+      {
+        "nome_coluna": "cod_cliente",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_cliente"
+        }
+      },
+      {
+        "nome_coluna": "ind_comex",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_comex"
+        }
+      },
+      {
+        "nome_coluna": "ind_extemp",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_extemp"
+        }
+      },
+      {
+        "nome_coluna": "periodo",
+        "tipo_dado": "varchar(6)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "periodo"
+        }
+      },
+      {
+        "nome_coluna": "valor",
+        "tipo_dado": "numeric(18,2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "valor"
+        }
+      },
+      {
+        "nome_coluna": "qtd",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "qtd"
+        }
+      },
+      {
+        "nome_coluna": "cod_mcapt",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_mcapt"
+        }
+      },
+      {
+        "nome_coluna": "nat_oper",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nat_oper"
+        }
+      },
+      {
+        "nome_coluna": "ind_nat_jur",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_nat_jur"
+        }
+      },
+      {
+        "nome_coluna": "ind_tp_pix",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_tp_pix"
+        }
+      },
+      {
+        "nome_coluna": "sq_1500",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_1001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_1001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_1500"
+    ],
+    "filhos": []
+  },
+  "1600": {
+    "nome_tabela": "dimp_1600",
+    "registro_principal": "1600",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "cod_ip_par",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "cod_cliente",
+            "tipo_dado": "varchar"
+          },
+          {
+            "nome_campo": "periodo",
+            "tipo_dado": "varchar(6)"
+          },
+          {
+            "nome_campo": "vl_canc",
+            "tipo_dado": "numeric(18,2)"
+          },
+          {
+            "nome_campo": "nat_oper",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "cod_mcapt",
+            "tipo_dado": "varchar"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "cod_ip_par",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_ip_par"
+        }
+      },
+      {
+        "nome_coluna": "cod_cliente",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_cliente"
+        }
+      },
+      {
+        "nome_coluna": "periodo",
+        "tipo_dado": "varchar(6)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "periodo"
+        }
+      },
+      {
+        "nome_coluna": "vl_canc",
+        "tipo_dado": "numeric(18,2)",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "vl_canc"
+        }
+      },
+      {
+        "nome_coluna": "nat_oper",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "nat_oper"
+        }
+      },
+      {
+        "nome_coluna": "cod_mcapt",
+        "tipo_dado": "varchar",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "cod_mcapt"
+        }
+      },
+      {
+        "nome_coluna": "sq_1600",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_1001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_1001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_1600"
+    ],
+    "filhos": []
+  },
+  "9001": {
+    "nome_tabela": "dimp_9001",
+    "registro_principal": "9001",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "ind_mov",
+            "tipo_dado": "integer"
+          }
+        ]
+      },
+      {
+        "caminho": "9990",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "qtd_lin_9",
+            "tipo_dado": "integer"
+          }
+        ]
+      },
+      {
+        "caminho": "9999",
+        "ocorrencia": "1",
+        "campos": [
+          {
+            "nome_campo": "qtd_lin",
+            "tipo_dado": "integer"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "ind_mov",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "ind_mov"
+        }
+      },
+      {
+        "nome_coluna": "qtd_lin_9",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "9990",
+          "nome_campo": "qtd_lin_9"
+        }
+      },
+      {
+        "nome_coluna": "qtd_lin",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "9999",
+          "nome_campo": "qtd_lin"
+        }
+      },
+      {
+        "nome_coluna": "sq_9001",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      }
+    ],
+    "chave_primaria": [
+      "sq_9001"
+    ],
+    "filhos": [
+      "dimp_9900"
+    ]
+  },
+  "9900": {
+    "nome_tabela": "dimp_9900",
+    "registro_principal": "9900",
+    "is_master": false,
+    "registros": [
+      {
+        "caminho": "",
+        "ocorrencia": "n",
+        "campos": [
+          {
+            "nome_campo": "reg_blc",
+            "tipo_dado": "integer"
+          },
+          {
+            "nome_campo": "qtd_reg_blc",
+            "tipo_dado": "integer"
+          }
+        ]
+      }
+    ],
+    "colunas": [
+      {
+        "nome_coluna": "reg_blc",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "reg_blc"
+        }
+      },
+      {
+        "nome_coluna": "qtd_reg_blc",
+        "tipo_dado": "integer",
+        "origem": "dimp",
+        "registro": {
+          "caminho": "",
+          "nome_campo": "qtd_reg_blc"
+        }
+      },
+      {
+        "nome_coluna": "sq_9900",
+        "tipo_dado": "serial4",
+        "origem": "serial"
+      },
+      {
+        "nome_coluna": "sq_9001",
+        "tipo_dado": "int4",
+        "origem": "registro_pai",
+        "tabela_origem": "dimp_9001"
+      }
+    ],
+    "chave_primaria": [
+      "sq_9900"
+    ],
+    "filhos": []
+  }
+}
